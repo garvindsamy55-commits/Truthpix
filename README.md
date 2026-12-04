@@ -2,7 +2,11 @@
 > **"See Beyond the Pixels."**
 > Advanced AI Image Authenticity & Digital Forensics Platform
 
-**Live Deployment:** [https://truthpix-ai-kzxd.vercel.app/](https://truthpix-ai-kzxd.vercel.app/)
+[![Live Demo](https://img.shields.io/badge/LIVE_DEMO-VERCEL-00E5B8?style=for-the-badge&logo=vercel&logoColor=white)](https://truthpix-ai-kzxd.vercel.app/)
+![Next.js](https://img.shields.io/badge/NEXT.JS-14-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TYPESCRIPT-5-8B5CF6?style=for-the-badge&logo=typescript&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/TAILWIND_CSS-V3-00E5B8?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![Framer Motion](https://img.shields.io/badge/FRAMER_MOTION-ANIMATED-8B5CF6?style=for-the-badge&logo=framer&logoColor=white)
 
 TRUTHPIX AI is an advanced, production-quality digital image intelligence platform that investigates whether an image is a genuine photograph, AI-generated, AI-edited, manipulated (spliced/in-painted), or inconclusive due to insufficient evidence.
 
